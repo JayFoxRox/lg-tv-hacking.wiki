@@ -85,6 +85,12 @@ There's a backdoor for the magic sysrq key (https://wiki.hevs.ch/uit/index.php5/
 It appears to be <kbd>x</kbd> and will launch /usr/sbin/sysrq_shell in a root shell.
 sysrq_shell will pause lginput2 and start a root shell.
 
+- The kernel is compiled with `CONFIG_MAGIC_SYSRQ=y` and `CONFIG_MAGIC_SYSRQ_DEFAULT_ENABLE=0x1` so it should be enabled on boot
+- `/etc/sysctl.conf` pulls it to 0 via `kernel.sysrq=0`
+- `/etc/systemd/system/sysctl-starfish.service` has `ExecStart=/bin/sh -euc 'echo 1 > /proc/sys/kernel/sysrq'` if `ConditionKernelCommandLine=!debugMode=5`
+
+So there is a chance that sysrq is enabled during early booting (untested).
+
 
 ## Hidden menus
 
