@@ -1,13 +1,87 @@
 The research in this wiki will mostly (exclusively?) be based on the OLED55CX9LA model (firmware 04.50.90).
 
+
+## Bootloader
+
+According to hellobox on openlgtv discord, the bootloader is "lxboot for LX SoCs; otherwise uboot"
+
+
+## Firmware reverse engineering
+
+- You can get most previous firmwares on the korean website **FIXME**
+- For some models you can also get them on other websites or some russian telegram channel **FIXME**
+- You can use https://github.com/openlgtv/epk2extract to extract the kernel
+
+The kernel base is probably ffffffc000088000.
+
+
+## Interesting folders
+
+- /etc/palm/schemas/
+    Contains some outdated schema for luna calls
+- /usr/palm/applications/
+    Contains the JS applications (not run as root?)
+- /usr/palm/services/
+    Contains the JS services (run as root?)
+- /usr/share/luna-service2/
+    Contains the ACG / trust level stuff
+- /usr/share/ls2/roles/
+    More trust level stuff
+- /etc/palm/db/
+    db8 kinds
+- /etc/palm/luna-downloadmgr/
+    Contains the regex for allowed downloads.
+    Additionally, the code will disallow ".." in the `targetDir`.
+    `targetFilename` also has some restrictions **FIXME**
+
+
+## Acroynms
+
+- sm = security manager
+- sam = [system?] application manager
+- asm = attached storage manager
+- cis = ? (roomconnect? Only in some regions)
+- cbox = content box (also responsible for media indexing? had the lrc bug in DejaVuln)
+- mojo = ? (media indexer?)
+- bam
+- utp
+- mss
+- drm
+- sdx
+- acr2
+- pbs
+- tnm
+- asc
+- msc
+- fepg
+- tvrm
+- hdcp2
+- dmr
+- bosp
+- ssc
+- nopd
+- dmost
+- swue
+- bsp
+
+
 ## Known bugs
 
 - arping and ping in nettools probably allow shell injection
+- memchute-ready runs script from /home/root
+
+
+## AccessUSB
+
+Some device by LG that can be used to unlock more features:
+
+- https://habr.com/ru/articles/656565/
+- https://xdaforums.com/t/lg-accessusb-webos-debug-root-access.3982339/
 
 
 ## sysrq_shell backdoor
 
-There's a backdoor for the magic sysrq key.
+There's a backdoor for the magic sysrq key (https://wiki.hevs.ch/uit/index.php5/Tools/Linux/MagicSysRqKey#Serial_ports)
 It appears to be <kbd>x</kbd> and will launch /usr/sbin/sysrq_shell in a root shell.
 sysrq_shell will pause lginput2 and start a root shell.
 
