@@ -67,9 +67,9 @@ The kernel base is probably ffffffc000088000.
 
 ## Known bugs
 
-- arping and ping in nettools probably allow shell injection
-- memchute-ready runs script from /home/root
-
+- arping and ping in nettools probably allow shell injection (shell injection)
+- memchute-ready runs script from /home/root (shell injection by arbitrary write)
+- ssap server verifies clients by signature and stores them in db8, but likely also provides access to db8 (privilege escalation)
 
 ## AccessUSB
 
