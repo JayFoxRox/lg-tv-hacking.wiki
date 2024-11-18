@@ -33,6 +33,10 @@ The kernel base is probably ffffffc000088000.
     Contains the regex for allowed downloads.
     Additionally, the code will disallow ".." in the `targetDir`.
     `targetFilename` also has some restrictions **FIXME**
+- /usr/palm/services/com.webos.service.secondscreen.gateway/interfaces/
+    Mapped functions for ssap
+- /usr/palm/services/com.webos.service.secondscreen.gateway/permission-types/
+    Permission types for ssap (unsigned permissions ignore anything with "SECURE")
 
 
 ## Acroynms
@@ -112,6 +116,7 @@ So there is a chance that sysrq is enabled during early booting (untested).
 ## Official docs
 
 - https://webostv.developer.lge.com/develop/tools/sdk-introduction
+- https://www.webosose.org/docs/tools/commands/luna-send/
 
 
 ## URL collection
