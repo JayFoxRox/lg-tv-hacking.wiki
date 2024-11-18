@@ -103,6 +103,17 @@ So there is a chance that sysrq is enabled during early booting (untested).
 - VRR Info: (Green button 7 times) https://youtu.be/GI041r_670Y?t=80
 
 
+## Open source code
+
+- db8 userspace tools: https://github.com/webosose/db8
+- LG GPL code releases: http://opensource.lge.com/product/list?page=&ctgr=005&subCtgr=&keyword=oled55cx9LA&schType=
+
+
+## Official docs
+
+- https://webostv.developer.lge.com/develop/tools/sdk-introduction
+
+
 ## URL collection
 
 - https://gist.github.com/Informatic/1983f2e501444cf1cbd182e50820d6c1
@@ -112,6 +123,4 @@ So there is a chance that sysrq is enabled during early booting (untested).
 - https://gist.github.com/throwaway96/40a62e93fcd9c148edddb899b0cd47ae
 - https://www.webosbrew.org/
 - https://www.webosbrew.org/rooting/#can-i-root-my-tv
-- https://webostv.developer.lge.com/develop/tools/sdk-introduction
-- LG GPL code releases: http://opensource.lge.com/product/list?page=&ctgr=005&subCtgr=&keyword=oled55cx9LA&schType=
 - https://www.bitdefender.com/en-us/blog/labs/vulnerabilities-identified-in-lg-webos
