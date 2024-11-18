@@ -10,7 +10,7 @@ According to hellobox on openlgtv discord, the bootloader is "lxboot for LX SoCs
 
 - You can get most previous firmwares on the korean website **FIXME**
 - For some models you can also get them on other websites or some russian telegram channel **FIXME**
-- You can use https://github.com/openlgtv/epk2extract to extract the kernel
+- You can use https://github.com/openlgtv/epk2extract to extract the firmware image
 
 The kernel base is probably ffffffc000088000.
 
