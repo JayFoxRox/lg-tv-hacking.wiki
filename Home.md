@@ -71,6 +71,8 @@ The kernel base is probably ffffffc000088000.
 
 ## Known bugs
 
+- ssap allows alert creation because it (probably accidentally) uses `WRITE_NOTIFICATION_TOAST` instead of unused permission-type `WRITE_NOTIFICATION_ALERT` which is `SECURE` (wrong privileges)
+- the android ssap app client manifest does also allow `WRITE_NOTIFICATION_ALERT` (least privileges violation)
 - arping and ping in nettools probably allow shell injection (shell injection)
 - memchute-ready runs script from /home/root (shell injection by arbitrary write)
 - ssap server verifies clients by signature and stores them in db8, but likely also provides access to db8 (privilege escalation)
