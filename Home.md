@@ -1,4 +1,16 @@
-The research in this wiki will mostly (exclusively?) be based on the OLED55CX9LA model.
+The research in this wiki will mostly (exclusively?) be based on the OLED55CX9LA model (firmware 04.50.90).
+
+## Known bugs
+
+- arping and ping in nettools probably allow shell injection
+
+
+## sysrq_shell backdoor
+
+There's a backdoor for the magic sysrq key.
+It appears to be <kbd>x</kbd> and will launch /usr/sbin/sysrq_shell in a root shell.
+sysrq_shell will pause lginput2 and start a root shell.
+
 
 ## Hidden menus
 
