@@ -25,4 +25,13 @@ sysrq_shell will pause lginput2 and start a root shell.
 
 ## URL collection
 
+- https://gist.github.com/Informatic/1983f2e501444cf1cbd182e50820d6c1
+- https://gist.github.com/aabytt/bddbb1bcf031a050d89a89aeee3a6737
+- https://gist.github.com/throwaway96/b171240ef59d7f5fd6fb48fc6dfd2941
+- https://gist.github.com/throwaway96/827ff726981cc2cbc46a22a2ad7337a1
+- https://gist.github.com/throwaway96/40a62e93fcd9c148edddb899b0cd47ae
+- https://www.webosbrew.org/
+- https://www.webosbrew.org/rooting/#can-i-root-my-tv
+- https://webostv.developer.lge.com/develop/tools/sdk-introduction
 - LG GPL code releases: http://opensource.lge.com/product/list?page=&ctgr=005&subCtgr=&keyword=oled55cx9LA&schType=
+- https://www.bitdefender.com/en-us/blog/labs/vulnerabilities-identified-in-lg-webos
