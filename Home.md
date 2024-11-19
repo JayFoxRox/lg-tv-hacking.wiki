@@ -14,6 +14,27 @@ According to hellobox on openlgtv discord, the bootloader is "lxboot for LX SoCs
 
 The kernel base is probably ffffffc000088000.
 
+## Interesting interfaces
+
+- TCP Port 3000 / 3001: SSAP / com.webos.service.secondscreen for smart-phone remote control
+
+    There might even be a bluetooth variant of this **FIXME**
+    See https://github.com/throwaway96/webos-ssap-web/blob/master/demo.js
+
+- TCP Port 9761 / IP Control / tvlink-network-proxy
+
+    See https://github.com/WesSouza/lgtv-ip-control/blob/main/packages/lgtv-ip-control/src/classes/LGTV.ts#L40
+
+- USB export / import of settings to `GlobalClone00001.TLL` etc.
+
+- control4 [?] **FIXME**
+
+    https://www.control4.com/blog/55/home-automation-technologies/ claims this is zigbee - I doubt it. Will have to check out the SSDP and their driver.
+
+- USB Storage (including Thumbnail generation)
+
+- Access USB
+
 
 ## Interesting folders
 
