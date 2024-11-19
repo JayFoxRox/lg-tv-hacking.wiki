@@ -100,12 +100,12 @@ So there is a chance that sysrq is enabled during early booting (untested).
 
 ## Hidden menus
 
-- InStart (via ssap / service remote)
-- EzAdjust (via ssap / service remote)
+- InStart (via ssap / service remote), default password is 0413
+- EzAdjust (via ssap / service remote), default password is 0413
 - Host Diagnostics: (11111 on program tuning) https://youtu.be/GI041r_670Y?t=194
 - Various settings: (Mute 3 times) https://youtu.be/GI041r_670Y?t=99
 - HDMI Settings override: (1113111 on picture select mode) https://youtu.be/GI041r_670Y?t=136
-- Hotel mode: https://www.youtube.com/watch?v=51lAdeSt5Pg
+- Hotel mode: (Hold settings button for about 10 seconds, past the first menu, then enter the hotel mode password (default: 1105) and press the center scrollwheel) https://www.youtube.com/watch?v=51lAdeSt5Pg
 - VRR Info: (Green button 7 times) https://youtu.be/GI041r_670Y?t=80
 
 
