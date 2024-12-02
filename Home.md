@@ -98,6 +98,56 @@ The kernel base is probably ffffffc000088000.
 - memchute-ready runs script from /home/root (shell injection by arbitrary write)
 - ssap server verifies clients by signature and stores them in db8, but likely also provides access to db8 (privilege escalation)
 
+#### Accept EULA without internet
+
+Can be done like this:
+
+`luna://com.webos.service.apiadapter/settings/setSystemSettings`
+
+(then only add known keys for your TV, on mine this is the following)
+
+```
+{
+  "settings": {
+    "eulaStatus": {
+      "additional3Allowed": true,
+      "additionalDataAllowed": true,
+      "takeOnAllowed": true,
+      "additional2Allowed": true,
+      "additional1Allowed": true,
+      "networkAllowed": true,
+      "generalTermsAllowed": true,
+      "chpAllowed": true,
+      "customAdAllowed": true,
+      "remoteDiagAllowed": true,
+      "acrOnAllowed": true,
+      "thirdPartySharingAllowed": true,
+      "cookiesAllowed": true,
+      "customadsAllowed": true,
+      "additional5Allowed": true,
+      "acrAllowed": true,
+      "voice2Allowed": true,
+      "voiceAllowed": true,
+      "additional4Allowed": true,
+      "acrGdprAllowed": true,
+      "acrAdAllowed": true
+    }
+  }
+}
+```
+
+#### Potential read-oracle
+
+`luna://com.webos.service.apiadapter/settings/getSystemSettings`
+```
+{
+  "keys": [
+    "eulaInfoNetwork"
+  ]
+}
+```
+shows a local URL (HTML)
+
 ## AccessUSB
 
 Some device by LG that can be used to unlock more features:
